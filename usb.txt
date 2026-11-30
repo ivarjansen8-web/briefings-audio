@@ -1,145 +1,151 @@
-Here is your US briefing for Sunday, 29 November.
+Here is your US briefing for Monday, 30 November.
 
-New China/EU tariff push, GOP revolt over Nvidia's Huang, 11 December shutdown clock.
+Trump hedges on Iran Starlink report as Hegseth denies; Israel OKs Gaza force pilot; US proposes 301 tariffs on 14 economies.
 
-Compiled from sources dated 24 to 28 November 2026 (older context items flagged in-line). Items marked (unconfirmed) are single-source or early reports.
+Compiled from sources dated 24 to 30 November 2026. Items marked (unconfirmed) are single-source or early reports.
 
 1. Top stories.
 
-The White House proposed new Section 301 tariffs of roughly 15 to 35% on China, the EU, Japan, South Korea, India, Brazil and others on 25 November. The duties are meant to replace revenue lost when the Supreme Court struck down the IEEPA tariffs earlier this year, with a hearing on 25 January pointing to a February-March start.
+Trump said Sunday it is "possible" Iran used Starlink, undercutting Pentagon and SpaceX denials of a Washington Post report. The Post, citing four people, said a classified CENTCOM assessment given to Hegseth this summer described Iranian use of Starlink to coordinate one-way attack drones; spokesman Sean Parnell says the department has "no record" of such a report, though his statement did not address whether Iran used Starlink at all.
 
-Republicans are openly breaking with Trump after Nvidia reinstated Jensen Huang as CEO on 23 November following presidential pressure on the board. Senators Cramer, Cornyn, Curtis and Ricketts, and Reps. Bacon and Huizenga, have objected, and Sen. Cotton called the Megaspeed controversy "the tip of the iceberg".
+Israel's caretaker government approved a limited pilot deployment of the Gaza stabilisation force on 29 November. The cabinet gave the force one defined mission, disarming Hamas, narrower than the UN mandate, after US pressure via the Board of Peace; Israel still blocks the Gaza police force and technocratic committee.
 
-The stopgap funding bill expires 11 December, and the White House wants 5 dollarsbillion for Golden Dome added to the next one. The request, reported by Punchbowl and SpaceNews, assumes a stopgap through 31 March and is already drawing GOP fire.
+USTR proposed new Section 301 tariffs on 14 economies, including China and the EU, on 25 November. Proposed rates run from about 15% up to 35 to 40%, comments are due 5 January 2027, and Japan and the EU have protested.
 
-A run of federal IT incidents continues to unsettle Washington. The NYT reported a 24 November intrusion into a CIA/ODNI unclassified open-source system, while officials say the NSA and other outages were maintenance-related.
+A wave of cyber intrusions has hit US national-security agencies. Reuters reported on 27 November that hackers breached the Air Force's Cloud One platform, after reported breaches at the CIA, ODNI, FBI and FinCEN.
 
-Democrats won the House on 3 November with a large majority and are expected to install Hakeem Jeffries as Speaker in January. Exit polls put Trump's approval at 38%, which shapes every fight above.
+Republican senators broke with Trump over his role in reinstating Nvidia CEO Jensen Huang. Ricketts, Cornyn, Cotton and Curtis criticised the move, and Huang will give transcribed interviews to Senate Banking in December.
 
 2. White House and the administration.
 
-Trump personally pressed Nvidia's board to reinstate Huang and said a pardon "is always an option, I guess, but I don't think it'll be necessary." The remark stoked the bipartisan concern about executive interference in a private company.
+The White House defended Huang's reinstatement on 29 November. Kevin Hassett defended the decision as GOP criticism continued, and Trump has said the FBI probe resolved security concerns.
 
-National Cyber Director Sean Cairncross was reportedly dismissed in November (unconfirmed). Only a Wikipedia entry carries this, so treat it with caution, but it fits the week's cyber turbulence.
+AG Blanche and FBI Director Patel declined to answer questions on the Huang investigation on 24 November. Not answering reporters on a probe the president says cleared Huang feeds the bipartisan demand for transparency.
 
-Trump said on 9 November that his "great dislike" of Israel contributed to Republican midterm losses. Alongside the Iran war and gasoline prices, he named it as a drag, an unusual public self-diagnosis.
+National Cyber Director Sean Cairncross is out; Pentagon CIO Kirsten Davies is acting director. The change followed a week of aviation, Microsoft and government outages that officials say were not cyberattacks.
 
-The administration is appealing a judge's order restoring White House access for CNN, MS NOW and Politico. Judge Timothy Kelly, a Trump appointee, found the ban likely violated the First Amendment (October ruling, still live).
-
-DHS said an armed man was arrested near the White House and had planned to kill Trump (unconfirmed, single aggregator summary). Details were thin in what I could retrieve.
+Trump approval sits in the low-to-mid 30s. Reuters/Ipsos had 32% in early November and Economist/YouGov 33% approve, 63% disapprove on 20 to 23 November.
 
 3. Congress (House, Senate, key votes, investigations)
 
-The outgoing GOP House is trying to avoid a shutdown on 12 December. Rep. Ralph Norman opposes any continuing resolution, and some Republicans object to a White House request that delays a hemp-cannabinoid ban.
+The House Rules Committee meets at 4 p.m. today on the Bipartisan American Affordability and Jobs Act (BAAJA, H.R. 2347). The Senate passed it 62 to 33 on 19 November; a House rule and final vote may come as early as 1 December (timing tentative).
 
-The House voted 211 to 204 on 10 November to refer Rep. Massie's Hegseth impeachment articles to Judiciary, effectively shelving them this Congress. Massie was the only Republican to side with Democrats, and a dozen Democrats were absent.
+The Senate returns today at 3 p.m., with a 5:30 p.m. vote to confirm Kyle Reardon as an Alaska district judge. Judicial confirmations continue to fill the lame-duck calendar.
 
-Democrats are signalling oversight and a tariff-ending bill for January. Jeffries and Schumer named health care, housing, energy, groceries and child care as priorities, but a Trump veto limits the agenda.
+Huang and Nvidia's general counsel have agreed to transcribed interviews in December at Senate Banking Chair Tim Scott's request. Warren says it adds urgency to export-control bills.
 
-Lawmakers remain sceptical of the "patching" explanation for federal outages. At a 18 November House Homeland hearing, Reps. Goldman and McCaul questioned DNI Jay Clayton, and chairman Garbarino criticised FBI Director Kash Patel for skipping it.
+The 1.5 dollarstrillion defence request is stalled, with analysts expecting a figure near 1 dollarstrillion. The NDAA failed a Senate procedural vote, a stopgap funds government, and incoming Democratic majorities hold leverage.
+
+Reports say Rep. Massie plans to force an impeachment vote on Hegseth when Congress returns (unconfirmed). The House tabled an earlier effort on 10 November.
 
 4. Courts and the Supreme Court.
 
-The Court will hear Trump's suspension of asylum access at the southern border, after granting review on 13 November. A ruling is expected by June, and the restrictions stay in force meanwhile.
+The administration filed, then withdrew, an emergency application on Venezuelan TPS. It was its third attempt; the Ninth Circuit extended its stay. Coverage conflicts on whether the application was still pending.
 
-The justices hear argument on Wednesday, 2 December, on whether assault-weapons bans violate the Second Amendment. The Court deferred Cook County's mootness request until argument, so a ruling is likely around June.
+SCOTUSblog finds the administration files fewer emergency applications and wins fewer than last term. It won 5 of 9 last term (56%), and Justice Alito has predicted the docket will continue.
 
-The earlier IEEPA tariff defeat still shapes policy. The new tariffs use Section 301 precisely to avoid a repeat.
+The Court swiftly denied an administration bid over California ballots from suspected noncitizen voters, with no noted dissents. The filing was denied hours after it was made.
 
-Civil-rights groups have sued over ICE removing 20,000+ detainees from its public locator (unconfirmed, single outlet).
+Judges ruled against ICE detention in several cases, including three for detained Cubans. A Washington federal judge held on 24 November that one detention was unlawful.
+
+Background: the Court struck down the IEEPA tariffs 6 to 3 in February; importers must file their own refund claims. That ruling is why the administration now uses Section 301 and 232.
 
 5. Parties, elections and polls.
 
-Democrats won the House on 3 November with roughly 258 to 259 seats against about 173 for Republicans in current counts. That is the largest Democratic House majority since 1992, per Latin Times.
+Democrats won both chambers in the midterms, and independents broke nearly two-to-one for them. Economist/YouGov found this in post-election polling.
 
-Trump's approval was 38% in CBS exit polling, the lowest for a sitting president in a midterm. Democrats' announced agenda polls at 54% approve, 35% disapprove in one ActiVote survey.
+Reuters/Ipsos (13 to 16 November): 49% of Democrats are optimistic and 52% of Republicans discouraged. 92% of Democrats but only 51% of Republicans are confident the midterms were fair.
 
-Democratic leaders are themselves unpopular. A YouGov/Economist poll (13 to 16 November) found 41% unfavourable for Jeffries and 50% for Schumer.
+AP VoteCast found Democrats' issue edge is slim despite the win. Many voters still dislike the party.
 
-GOP leadership elections were held after the midterms. CBS covered the new leaders being picked, while the Hegseth vote was killed the same week.
+Republican-leaning analysts argue the margin came from 2024 Trump voters staying home. The Post column of 25 November cautions the GOP to persuade beyond the base.
 
-6. Foreign policy (Middle East focus)
+6. Foreign policy (with a Middle East focus)
 
-Trump announced on Election Day that US aid to Israel (about 4 dollarsbillion a year) would end at year-end because "they don't need it." Congress appropriates the money and the MOU runs to September 2028, so most analysts doubt it will stop.
+CENTCOM says a US aircraft destroyed an IRGC unmanned vessel attempting to lay mines in the Strait of Hormuz. CENTCOM says main routes are clear; Iran claims two tankers hit mines, which some experts doubt.
 
-The US-Iran conflict sits at a "status quo", with Rubio saying there is "no need" to restart combat operations. The naval blockade reportedly remains while no talks are under way, per UK Commons Library and CBS; analysts fear renewed strikes after the midterms.
+The US-Iran truce broke down after Iran struck ships on 8 July, and a US blockade of Iranian ports followed the failed Islamabad Talks. More than 4,000 vessels have transited under US protection; no current talks were found.
 
-Foreign Policy reported US strikes on Iran on 3 November, the same day as the aid announcement. That makes the Iran war the dominant liability in Trump's midterm loss narrative.
+Israel approved the Gaza force pilot but is still blocking the police force and technocratic government. Albania, Kosovo and Kazakhstan have pledged personnel, and Netanyahu leads a caretaker government after an inconclusive election.
 
-Ukraine talks are slow. Witkoff and Kushner took part in trilateral talks in Abu Dhabi on 10 to 11 November, and Russia played down claims of a European role; I found no late-November results.
+Ukraine: UAE talks in November produced limited progress. Kushner said "significant differences remain," Moscow demands Donbas, and ISW says no ground advances on 28 November.
 
-Gaza coverage was thin this period. Quiet: nothing significant found in the last 72 hours beyond the October 2025 ceasefire framework.
+Trump met Xi (and Putin, in a trilateral) in Shenzhen around 18 November. The trip covered trade and AI, and the new 301 tariffs on China fall against a truce that could lapse after 10 January.
 
 7. Defence and the Pentagon.
 
-Hegseth issued a classified memo restricting the US-Canada defence relationship, first reported by the Washington Post on 21 November. Canada's defence minister says he has seen no change so far.
+The Pentagon denies the Starlink report while Trump hedges. The dispute puts Hegseth and Elon Musk under scrutiny.
 
-The Pentagon followed with a fact sheet around 23 November criticising Canadian spending and readiness.
+Hegseth issued a classified memo limiting military cooperation with Canada, and the Pentagon published a critical fact sheet. The step strains a core NORAD ally.
 
-Hegseth wants the top civilian for special operations raised to service-secretary equivalent. Breaking Defense reported the plan on 12 November.
+Hegseth is urging Congress to back a 1.5 dollarstrillion budget while Democrats prepare to cut it. He vowed to defend Pentagon policies as Democrats take Congress.
 
-The White House also seeks faster spending on missiles and "Trump-class" battleships, plus 21.3 dollarsbillion for submarines, in the stopgap anomalies list.
+The Air Force cloud breach disrupted application updates and revoked some admin rights. The Air Force did not confirm; Leidos operates the platform.
 
 8. Intelligence and OSINT.
 
-The CIA and ODNI disclosed an intrusion on 24 November into an unclassified open-source intelligence system, with preliminary indications of China (unconfirmed). Officials say no classified systems were hit and the issue was fixed.
+The CIA and ODNI disclosed a breach of some unclassified information, with ODNI saying no classified systems or critical capabilities were disrupted. The NYT first reported it; the FBI has had two separate breaches.
 
-The FBI is investigating a suspected breach of its NCIC criminal database. DNI Clayton, in office since 3 August, declined to discuss it.
+The intrusions now span the FBI, CIA, ODNI, FinCEN and Air Force within about a week; attribution is unknown. One report cites AI-assisted hacking (unconfirmed).
 
-The NSA restored normal operations after a three-day classified-network outage, which Clayton ascribed to patching. He said the outages were separate and not a coordinated attack, while Washington stays sceptical.
+Tulsi Gabbard left as DNI effective 19 June 2026, citing family reasons. Oversight of the breaches therefore falls to her successor.
 
-Open-source: ISW's 28 November assessment says Ukrainian forces still hold positions in southern Kostyantynivka, based on geolocated footage (open-source, unverified).
+A three-day NSANet outage was reported on 20 November (unconfirmed, single source).
 
-Open-source: Bellingcat found EU Sentinel imagery over Gaza and the West Bank has been delayed by a day since 28 March (open-source, October).
+Open-source (unverified): ISW's 28 November assessment records Ukrainian strikes on oil sites in Rostov and Samara and 162 Russian drones overnight.
 
 9. Economy, trade and tariffs.
 
-October inflation ran at 3.8% year on year, with core at 3.3%, per a ByteWire summary (single aggregator, unconfirmed).
+The Section 301 proposals cover Bangladesh, Cambodia, China, the EU, India, Indonesia, Japan, Korea, Malaysia, Singapore, Switzerland, Taiwan, Thailand and Vietnam. Goods under Section 232 are exempt, and implementation would likely begin in 2027.
 
-Economists expect about 90,000 November jobs and unemployment near 4.1%, with the BLS report due Friday 4 December. Bloomberg says steady hiring keeps the Fed focused on inflation.
+Markets price a 99% chance of a quarter-point Fed move on 9 December. One source describes it as a hike to 4.00 to 4.25% (unconfirmed; check against the Fed).
 
-Goldman estimates the new tariffs would lift the overall US tariff rate from 7.8% to 9.2%, while an AEI economist says China's rate barely moves. Section 232 duties stay and are not stacked.
+November payrolls, due 4 December, are forecast near +90,000 with unemployment at 4.1%.
 
-Al Jazeera's 28 November opinion piece argues tariffs have become America's "new normal." Partisan framing: critical of Trump.
+A Kansas City Fed analysis puts the 2025 tariffs' cost at about 19,000 jobs a month, while a Chicago Fed study found no significant short-run effect. The evidence is split.
 
 10. Immigration and homeland security.
 
-DHS says ICE made more than 491,000 arrests and 483,000 deportations in FY2026, a record. This is an agency press release, so it is self-reported.
+DHS says ICE removed 483,200 people in fiscal 2026, a 9% record increase. That is still under Trump's one-million goal.
 
-Reuters reported ICE courthouse arrests in New York, Phoenix, Los Angeles and Seattle, with dropped cases opening fast-track removals. The date was not shown.
+About 100 Brazilian and Chilean detainees were reportedly shackled over 24 hours on a plane in Bogota (unconfirmed, single source).
 
-The Supreme Court asylum case keeps the border restrictions in force until a ruling.
+The administration is fighting state prosecutions of ICE agents. The clash is a federal-state flashpoint under new Democratic governors.
 
-Nothing dated 27 to 28 November surfaced on immigration. Quiet beyond the items above.
+DHS says an armed man arrested near the White House planned to kill Trump (date unclear, unconfirmed).
 
 11. States and governors.
 
-Six states with Guard troops in D.C. elected Democratic governors, who take office in January. Together they have 662 troops there, 514 from Georgia; D.C. Council member Brooke Pinto is pressing for withdrawal.
+D.C. officials are lobbying newly elected Democratic governors to recall National Guard troops from the capital.
 
-Georgia's Keisha Lance Bottoms criticised the mission without announcing a recall, and Iowa's Rob Sand wants to consult military leaders first. The Pentagon has authorised the mission to January 2029.
+Redistricting fallout continues. A Daily Signal piece on 29 November reviews Ohio's court-ordered map, and Maryland voters approved a redistricting ballot measure with about 60%.
 
-Maryland voters approved Question 3 on 3 November with about 60%. I could not confirm what it covers beyond a redistricting-related listing.
+Thune and Rounds split on the BAAJA Senate vote. The bill's permitting provisions draw property-rights and tribal-sovereignty objections.
+
+Quiet otherwise: no other major gubernatorial developments surfaced in the last 72 hours.
 
 12. Media and public opinion.
 
-Judge Kelly's order requires the White House to admit CNN, MS NOW and Politico while their suit proceeds. The government said it will appeal, and CBS reports Trump is weighing moving the press corps out of the building (unconfirmed).
+Coverage of Trump's Starlink remark frames it as undercutting Hegseth, a notable split in tone between The Daily Beast and the Pentagon's own line. Partisan framing differs sharply.
 
-Trump's 38% midterm approval frames coverage. Right-leaning outlets stress the Democrats' own poor leader ratings, and left-leaning outlets stress the approval low.
+The Daily Wire and CNN both cast the Huang episode as a rare GOP Senate revolt. Agreement across the spectrum signals real intra-party friction.
 
-Coverage of the Nvidia fight is bipartisan, with the New Republic mocking the reinstatement and Newsweek listing Republican dissenters.
+Voters rate Trump poorly on cost of living: just 21% approve in Reuters/Ipsos.
+
+Averages show Trump approval around 36% and disapproval 61.5% as of 24 November.
 
 What to watch.
 
-Wed 2 December: Supreme Court oral argument on assault-weapons bans.
+Mon 30 November: House Rules meets on BAAJA at 4 p.m.; Senate vote on judge Reardon at 5:30 p.m.
 
-Fri 4 December: BLS November jobs report.
+Tue 1 December: possible House floor vote on BAAJA (tentative).
 
-By Fri 11 December: Congress must pass a stopgap or face a shutdown from 12 December; watch the Golden Dome 5 dollarsbillion and hemp provisions.
+Fri 4 December: November jobs report (consensus about +90,000, 4.1% unemployment).
 
-Through December: FBI NCIC and CIA/ODNI breach attribution, and whether Patel testifies.
+8 to 9 December: Fed meeting; markets price a quarter-point move.
 
-End of December: Trump's stated cut-off of Israel aid, and whether Congress or Netanyahu pushes back.
+December (date TBC): Huang and Nvidia counsel transcribed interviews at Senate Banking; a possible Hegseth impeachment vote.
 
-3 January onward: Democrats take the House, Jeffries is expected as Speaker, and the Hegseth impeachment and tariff fights restart; 25 January Section 301 hearing.
+5 January 2027: comment deadline for the Section 301 tariffs; 10 January is the China truce cliff.
 
 That's the end of your US briefing. Sources are on your dashboard.
