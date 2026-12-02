@@ -1,153 +1,147 @@
-Here is your US briefing for Tuesday, 1 December.
+Here is your US briefing for Wednesday, 2 December.
 
-Trump holds Netanyahu back on Iran strikes; Schumer faces leadership vote; December 11 funding fight.
+Trump reportedly blocks Israeli Iran strike; shutdown deadline looms December 11; Nvidia's Huang grilled by House.
 
-Compiled from sources dated 25 November to 1 December 2026. Items marked (unconfirmed) are single-source or early reports.
+Compiled from sources dated 25 November - 2 December 2026. Items marked (unconfirmed) are single-source or early reports.
 
 1. Top stories.
 
-Trump told Axios on 30 November that Israel should not strike Iran until it has a new government, and he has not given Netanyahu a green light. CENTCOM is reportedly still ordered to stay ready to resume major combat operations, so the pause is conditional and Axios notes Trump has reversed himself before.
+Trump reportedly blocked a planned Israeli strike on Iran this week. AP, citing officials from two Middle Eastern countries, says Netanyahu sought US permission and help defending against a counterattack, and was discouraged; Netanyahu's office called the report fake news. It matters because Washington is now the main brake on renewed escalation.
 
-Senate Democrats hold a secret-ballot vote today on their leader, with Chuck Schumer facing Chris Van Hollen. Schumer is the favourite: the Washington Post tracker shows about 17 public backers against Van Hollen's claimed "north of 15", with a majority of the caucus needed. The contest is the first contested Democratic leadership race in decades and splits partly over Israel policy.
+Congress has until 11 December to avert a shutdown, with no deal. Negotiators are weighing a stopgap into February or March, while some Democrats want limits on Iran war funding. Democrats take the House in January, which raises the stakes.
 
-Congress faces an 11 December funding deadline, and the Iran war is the main sticking point. Sen. Tim Kaine is drafting language to bar spending on the war; a stopgap into early next year is the most likely outcome.
+Nvidia's Jensen Huang testified for about 12 hours behind closed doors to House lawmakers on 1 December. House Foreign Affairs chair Brian Mast called it "willful blindness" on chip diversion to China, and Huang denied violating export rules. It keeps the China chip-export fight bipartisan.
 
-Israel's security cabinet approved an "initial pilot" of the International Stabilisation Force for Gaza on 29 November, after US pressure. The mandate is limited to disarming Hamas, and deployment is reportedly slated for January (unconfirmed, Kan report).
+The Supreme Court hears the AR-15 ban challenges today. The cases concern Cook County and Connecticut bans, and the Trump administration backs the challengers; a ruling is expected around June 2027.
 
-USTR proposed Section 301 "excess capacity" tariffs of up to 35% on 14 economies on 25 November. They are proposals only, with comments due 5 January 2027.
+Israel approved a pilot deployment of the Gaza stabilisation force. A temporary base is planned in Rafah, and foreign troops could enter as soon as January.
 
 2. White House and the administration.
 
-The White House unveiled its 2026 Christmas decor on 30 November, with the theme "America in Bloom" and a hologram tree. It is a light item, but it shows the administration's usual spectacle-first communications.
+Trump said he is "in no rush" to name a press secretary. The post has been vacant since Karoline Leavitt left, and her first replacement lasted five days in October. CBS News, 1 December (unconfirmed, summarised from a topic page)
 
-The White House press secretary role has reportedly been largely vacant since Karoline Leavitt stepped aside in August. Trump is also reportedly weighing moving the press corps out of the building, and a judge has said the media ban likely violated the First Amendment. CBS News tag page, November (unconfirmed)
+Stephen Miller has been chief of staff since 9 November, replacing Susie Wiles. Wiles moved to Trump's political operation, and coverage framed the change as a doubling down on Trump's governing style ahead of the midterm aftermath.
 
-A White House cyber director was reportedly fired after national tech outages. The report is dated 20 November and comes from a single source. Times of Israel, 20 November (unconfirmed)
+Trump hosted Azerbaijan's Ilham Aliyev on 1 December to sign a Comprehensive Strategic Partnership Charter. It extends the Caucasus diplomacy begun in 2025.
 
-Trump's approval sits in the low-to-mid 30s after the November midterms. Civiqs has him at 34% approve and 59% disapprove through 25 November, and the Silver Bulletin average has 36/61.
+The administration is reportedly weighing a sale of the Red Cross complex near the White House to Trump's library foundation. The White House referred questions to GSA, and the Red Cross could be displaced.
 
-DHS is now led by Secretary Markwayne Mullin, after Noem's ouster. The change is a notable personnel turnover in the immigration portfolio.
+The White House issued a release on "historic" permitting reform legislation on 1 December. It backs the Senate-passed package now before the House.
 
 3. Congress (House, Senate, key votes, investigations)
 
-The House returns Tuesday with a 1:30 p.m. first vote, taking up the Senate-passed Bipartisan American Affordability and Jobs Act and the Epstein Files Transparency Act II. The permitting bill passed the Senate 62 to 33 on 19 November, but House Democratic votes are uncertain because of environmental and tribal opposition.
+The House adopted the rule for the Senate permitting bill 213 to 210. Most Democrats opposed it and six Republicans were absent; I found no confirmed final-passage result.
 
-Senate Democrats choose their leader today. Whoever wins leads a caucus that expects roughly 54 seats next Congress. Sherrod Brown is due to be sworn in on 15 December.
+The Epstein Files Transparency Act II passed 419 to 4 and goes to the Senate. The margin cleared the two-thirds threshold needed under suspension. CBS News live updates, 1 December (unconfirmed, tally from a single aggregator-style report)
 
-The House blocked Rep. Thomas Massie's eight-article impeachment of Defense Secretary Hegseth on 10 November. Reports say 211 to 204 to refer it to Judiciary; three articles concern the Iran war and War Powers deadlines. Jeffries has said he will discuss reviving it in the new Congress.
+Senate Democrats re-elected Chuck Schumer as their leader. He will be majority leader if the party takes the chamber as the NBC headline implies; the CBS report says leader.
 
-The NDAA is stalled over topline spending, Iran war restrictions and AI chip export controls. Democrats want to shrink Trump's roughly 1.15 dollars-1.5 trillion defence request, so the lame-duck session is the key leverage point.
+The Senate confirmed judges Daniel Ballou (53 to 46) and Robert Long (52 to 46). Party-line judicial pace continues in the lame duck.
 
-A permitting overhaul and the stopgap are the two must-pass items before the holidays. Leadership reportedly has not tied funding to the war on the House side.
+Senate Banking is expected to question Huang on Thursday, per Majority Leader Thune.
 
 4. Courts and the Supreme Court.
 
-The Court deferred a decision on whether to dismiss a major gun case on 24 November. It is the latest sign of a cautious pre-winter docket.
+Argument today in the AR-15 cases. The court deferred Cook County's mootness request until argument; Solicitor General John Sauer argues for challengers.
 
-The Court has granted review in Mullin v. RAICES, a challenge to the proclamation shutting down asylum at the border. The grant came on 13 November, and an argument date was not found in my search.
+The court agreed on 13 November to hear the administration's bid to suspend asylum at the southern border. It will be a major test of executive power over immigration.
 
-The administration withdrew its emergency application over Venezuelan protected status on 19 November. That narrows the immediate shadow-docket load.
+On 16 November the court declined DEI-related disputes and a "sensitive places" gun-ban challenge.
 
-Earlier this year the Court struck down Trump's sweeping tariffs, and a refund process for importers followed. This frames the administration's turn to Section 301 as a statutory workaround.
-
-Nothing in my searches showed a major ruling dated 30 November or 1 December. Check the order list today.
+Earlier landmark rulings frame the term: the court struck down the birthright-citizenship order in June and let mail-in voting restrictions proceed in August.
 
 5. Parties, elections and polls.
 
-Republicans lost control of both chambers in November. Democrats are expected to hold about 54 Senate seats, which changes oversight on the Iran war and Hegseth.
+Trump's approval sits in the mid-30s. Averages show 36.9% approve (PollCheck) and 35.4% (TrumpInsight); Civiqs has 34%.
 
-Reuters/Ipsos had Trump at 32% in mid-November, close to its 31% record low. Affordability is a leading drag.
+Reuters/Ipsos had Trump at 32% in early November, after a career-low 31% in October.
 
-Schumer's leadership challenge is the main intra-party story. Van Hollen argues for fresh, more progressive leadership, with Israel policy a dividing line.
+Jon Ossoff won re-election in Georgia over Mike Collins, so no Senate runoff was needed.
 
-Mid-decade redistricting continues. Mississippi's governor called a special session for 2 December on state Supreme Court districts, and Maryland voters approved a path to redraw lines next year.
+Democrats won the House in the midterms and take control in January, shaping lame-duck bargaining.
+
+Iowa holds a special election for Senate District 11 on 15 December.
 
 6. Foreign policy (Middle East focus)
 
-Trump is holding Netanyahu back from new Iran strikes until Israel forms a government. Eisenkot's Yashar party backed Trump's call on 30 November, and a US official reportedly warned that a unilateral strike could end the Trump-Netanyahu relationship (unconfirmed).
+Trump told Axios "you have to find out who the government is before you go on a strike against Iran." This ties US consent to Israel's coalition politics; Israeli opposition leader Gadi Eisenkot has been tapped to try to form a government.
 
-Iran's Mohsen Rezaei threatened the "greatest economic crisis of the century" if the US restarts the war. The war is eight months old, and Pickaxe Mountain was named as a possible target.
+Kan reported Netanyahu is still pushing for strikes despite Trump's opposition. Jerusalem Post, 1 December (unconfirmed)
 
-Israel's coalition talks are unresolved. Netanyahu and Eisenkot reportedly ended talks without agreement on 29 November, and Eisenkot then opened talks with Naftali Bennett.
+Trump said the US is "not looking" for a deal with Iran while Qatar tries to revive an MoU.
 
-Gaza's stabilisation force has limited approval. Board of Peace envoy Mladenov called it a "critical and meaningful step", but Israel has yet to decide on a Palestinian civilian police force.
+Israel signed a Status of Forces Agreement with the Board of Peace. The Gaza police force and civil committee remain blocked, and Hamas resists parts of the plan; UNSC Resolution 2803 authorises the force to end-2027.
 
-Ukraine talks have stalled. Abu Dhabi talks on 10 to 11 November produced no breakthrough, and Putin rejected foreign peacekeepers in Ukraine.
+Kim Jong Un began a state visit to China on 1 December. It signals his reluctance to meet Trump; Xi is due to see Trump at the G20 in Florida in mid-December.
 
 7. Defence and the Pentagon.
 
-Turkey asked Hegseth to restore its F-35 participation and its original 100-jet order at Pentagon talks on 30 November. The meeting was with Defence Minister Yaşar Güler, and no decision was reported (single source). Telangana Today, 1 December (unconfirmed)
+Hegseth ordered the comptroller to lead an overhaul of military pay systems.
 
-Hegseth fired the Pentagon's top military planner while Trump weighs renewed Iran strikes. He is the latest of nearly two dozen senior officers ousted or pushed out under Hegseth.
+Military families object to Hegseth, Rubio and Miller living on base housing at Fort McNair. An official told AP Hegseth did not request the renovations.
 
-CENTCOM is reportedly ready to resume major combat operations against Iran. The order stands even as Trump withholds approval for Israeli strikes.
+Congressman-elect Fred Wellman vows to investigate alleged Pentagon support for online influencers; the claims are unproven and the Pentagon hit back. IBTimes, December (unconfirmed)
 
-The NDAA and 11 December funding fight set the Pentagon's budget. Democrats are pushing to cut the request and add Iran restrictions.
+The White House asked for Golden Dome and Artemis money in the stopgap bill.
 
 8. Intelligence and OSINT.
 
-Bill Pulte has been serving as acting DNI since June, despite bipartisan questions about his qualifications. Warner argues he does not meet the statutory "national security expertise" test, and I could not confirm the current status of Jay Clayton's nomination. Warner, June (unconfirmed for current status)
+Earlier this year Gabbard, Ratcliffe and Patel testified on the Iran war; Gabbard called Iran's regime "intact but largely degraded." No new December hearings found.
 
-ODNI has reportedly shrunk to about half its size of 18 months ago. The CIA and ODNI reportedly run largely separate analytical operations, and an inspector general probe was reported; ODNI disputes the characterisation. Latin Times (unconfirmed)
+Patel has fired dozens of FBI agents, raising concern about losing national-security experience.
 
-OSINT (open-source, unverified): ISW's 30 November assessment cites geolocated footage of a lone Russian soldier at Prymorske, northwest of Orikhiv, as a likely infiltration mission. It is a small tactical data point, not a front-line shift.
+Huang said he did not believe Megaspeed executive Alice Huang was a Chinese intelligence asset, a point lawmakers pressed.
 
-OSINT: Bellingcat reported on 29 October that free ESA Sentinel imagery over Gaza and parts of the West Bank is delayed by 24 hours. It limits independent monitoring of Gaza.
+Open-source (ISW, unverified): ISW saw no evidence of Russian advances near Kharkiv despite milblogger claims; Ukrainian mid-range strikes slowed Russian logistics in November, and Russia launched 100+ drones on 1 December.
 
 9. Economy, trade and tariffs.
 
-USTR proposed Section 301 tariffs on 14 economies on 25 November. The economies are Bangladesh, Cambodia, China, the EU, India, Indonesia, Japan, Korea, Malaysia, Singapore, Switzerland, Taiwan, Thailand and Vietnam, with ceilings from 15% (EU, Japan, Korea) to 35% (Vietnam). Sources conflict on China's rate, so check USTR notices.
+USTR proposed Section 301 "overcapacity" tariffs on 14 economies: 15% all-in for the EU, Japan, South Korea, Taiwan and Switzerland, and 20% plus existing duties for China, rising to 20% and 40% if progress lags.
 
-The timeline runs into 2027. Comments are due 5 January 2027 and the statutory decision deadline is reportedly 11 March, so the tariffs likely will not bite for months.
+The EU says the 15% Turnberry ceiling must be respected; China calls overcapacity nonexistent. Retaliation signals are muted.
 
-Section 232 goods are reportedly exempt. This covers steel, aluminium, copper, vehicles, wood products, pharmaceuticals and semiconductors.
+The New York Fed found tariffs drove most price rises on 67 goods categories.
 
-The new tariffs raise the odds the Fed keeps rates higher for longer. The Yahoo Finance piece also notes that New York Fed's Williams has seen tariffs washing out of inflation.
-
-November payrolls are forecast at about +90,000, with unemployment near 4.1%. The report is due in the coming days.
+Analysts say the new tariffs raise the odds of the Fed holding rates higher for longer.
 
 10. Immigration and homeland security.
 
-DHS says ICE logged a record 483,200 deportations and more than 491,000 arrests in FY2026. The figures are agency claims, and the 3 million "departures" figure uses a broader measure.
+DHS says ICE carried out about 483,000 deportations in FY2026, a record, with nearly 1.2 million since Trump took office.
 
-A Fox News year-end review (30 November) links record deportations to deadly clashes, Noem's ouster and a Supreme Court defeat on birthright citizenship. It is a conservative-leaning outlet's framing.
+Syracuse's TRAC questions how DHS counts deportations.
 
-The Supreme Court has granted review of the asylum shutdown proclamation. It would be the main immigration case of the term.
+Massachusetts Governor Maura Healey objected to fast-tracked deportations of foster children in a letter to Blanche and Mullin.
 
-An advocacy tracker reports ICE detention data going dark. It is a single advocacy source. ICE Tracking (unconfirmed)
+Secretary Mullin has pledged judicial warrants for ICE home entries and reviewed Noem-era contracts.
 
 11. States and governors.
 
-Mississippi Gov. Tate Reeves called a special session for 2 December to redraw state Supreme Court districts. He proposed moving Sunflower County into District 3, and congressional redistricting is not on the call.
+Mississippi Governor Tate Reeves called a special session starting 2 December to redraw state Supreme Court districts, tied to an ACLU vote-dilution suit; maps are due by 1 February 2027.
 
-Democracy Docket frames the move as targeting the state Supreme Court. It is a progressive-leaning outlet.
+Iowa's Senate District 11 special election is set for 15 December.
 
-Maryland voters approved a referendum letting the legislature redraw lines, which would eliminate its one Republican-held seat. The attempt comes next year.
-
-Georgia's Republican legislative leaders rejected Gov. Kemp's redistricting call. They left room to revisit it.
+Healey's challenge on foster-child deportations shows blue-state resistance.
 
 12. Media and public opinion.
 
-Trump's approval is at 32 to 38% depending on pollster. Reuters/Ipsos 32%, Civiqs 34%, Silver Bulletin 36%, NBC average 38%.
+A judge said the White House likely violated the First and Fifth Amendments in revoking hard passes for CNN, MS NOW and Politico. This item is older and may not be current.
 
-Affordability is weighing on views. A report says 39% say they are worse off financially than a year ago.
+Affordability weighs on approval: 39% say their finances are worse than a year ago.
 
-The White House's financial disclosure page reportedly went offline and was restored after a CBS inquiry. It is a transparency flashpoint. CBS News (unconfirmed)
-
-A judge has reportedly found the White House media ban likely violated the First Amendment. Detail is thin in the results. CBS News (unconfirmed)
+The press-secretary vacancy leaves briefings irregular.
 
 What to watch.
 
-1 December: Senate Democrats' leadership vote (Schumer v. Van Hollen) and House votes on the permitting bill and Epstein Files II.
+2 December: AR-15 oral argument; Mississippi special session opens.
 
-2 December: Mississippi special session on Supreme Court districts at 11:00 a.m.
+3 December: Huang before Senate Banking.
 
-Early December: November jobs report (consensus about +90,000) and any Fed signals on tariffs.
+11 December: Government funding deadline; shutdown would start 12 December.
 
-11 December: Government funding deadline; watch Kaine's Iran war-funding language and the NDAA.
+Mid-December: G20 in Florida, a likely Trump-Xi meeting.
 
-15 December: Sherrod Brown sworn in, trimming the Republican Senate majority.
+15 December: Iowa SD 11 special election.
 
-Any day: a decision on renewed Iran strikes, tied to Israeli coalition talks (Eisenkot, Bennett, Netanyahu); Gaza ISF deployment expected in January.
+January: Possible first foreign troops in Gaza; Democrats take the House.
 
 That's the end of your US briefing. Sources are on your dashboard.
