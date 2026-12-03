@@ -1,137 +1,93 @@
-Today's briefing has not been written yet. Here is the latest one, from Saturday, 28 November.
+Here is your Sahel briefing for Thursday, 3 December.
 
-Niger reports 13 soldiers killed in Tillabéri; Burkina's JNIM-ISSP war; Barrick-Mali talks resume.
+Thin-coverage edition: ISWAP commanders reported killed in Borno, Burkina reopens Perkoa zinc mine, Mali blockade backdrop.
 
-Compiled from sources dated 4 to 27 November 2026. Items marked (unconfirmed) are single-source or early reports.
+Compiled from sources dated 27 Nov-1 December 2026, with older background where marked. Items marked (unconfirmed) are single-source or early reports.
 
-Method note: direct page fetching (WebFetch) was blocked for most outlets in this run, so every item below rests on search-engine summaries of the cited pages, not on a full read. Very little indexed reporting was dated within the last 24 to 72 hours, so most sections reach back up to three weeks and say so. Treat all figures as provisional and check the linked pages.
+Coverage warning: This run's search tool returned almost no reporting dated inside the last 24 to 72 hours, and several outlets (Sahara Reporters, APA, WAVN, Zambian Observer) could not be fetched from this session. Sections below therefore list only what was found, with dates, and say "Quiet" where I found nothing current. Absence here does not mean nothing happened. Treat this as a thin edition and check Reuters, AFP and RFI directly.
 
 1. Top stories.
 
-Thirteen Nigerien soldiers were reportedly killed in an attack in Tillabéri, according to an allAfrica press review dated 27 November (unconfirmed). I could not find a second source or the underlying report, and a targeted search surfaced only earlier 13-fatality incidents, so the date and toll need checking; Tillabéri remains Niger's deadliest theatre.
+Nigerian troops say they killed 14 ISWAP fighters, including commanders, in Borno on 30 Nov-1 December (unconfirmed). Search snippets credit the army's account; no ISWAP claim or independent check was available, so the figure is the military's alone.
 
-The AES states validated three joint health-cooperation mechanisms on 27 November, per the same press review (unconfirmed). It is a small but concrete step in building parallel institutions to ECOWAS.
+Burkina Faso reopened the Perkoa zinc mine on 27 November under 100% state ownership (unconfirmed, single secondary source). The state mining company SOPAMIB reportedly invested about 37 billion CFA francs (about 62 dollarsmillion); the junta's resource-nationalism push is the context.
 
-Barrick's new head of non-North American mining reportedly met Mali's prime minister in Bamako on 25 November (unconfirmed). The meeting is described as the first since the two-year gold dispute and reportedly included a site visit to Loulo-Gounkoto.
+Niger signed a headquarters agreement in Niamey on 30 November with the secretariat of the W-Arly-Pendjari protected-area complex. It is a minor but concrete sign of cross-border environmental cooperation continuing under the junta.
 
-Burkina Faso has seen no large-scale jihadist attack since late June, AFP reported on 6 November, but analysts call the lull deceptive. Attack frequency stays high while lethality has dropped, and JNIM's rivalry with Islamic State Sahel may be absorbing fighters.
-
-Mauritanian opposition leader Biram Dah Abeid resigned his parliamentary seat on 9 November. He announced it during the prime minister's policy-statement debate, a sharp signal of political tension in a state otherwise seen as the Sahel's stable exception.
+Little else could be verified inside the window; the wider Mali crisis (JNIM/FLA offensive and Bamako blockade since April) remains the structural backdrop. See section 2.
 
 2. Mali.
 
-JNIM claimed an IED attack on 2 November on a vehicle carrying Malian army and Russian Africa Corps personnel between Sévaré and Konna. This is a JNIM claim; no casualty figure was given in the summary I saw, and the claim is not independently verified.
+No verified Mali reporting dated 30 Nov-3 December was found. Quiet: nothing significant in the last 72 hours.
 
-Mali's council of ministers met on 27 November and announced a national exports day for 7 December in Bamako. The communiqué comes from junta-controlled channels and shows the government projecting normality despite the war.
+Background (older): JNIM and the Tuareg-led FLA launched coordinated attacks on 25 April 2026 that reportedly killed Defence Minister Sadio Camara, and JNIM declared a blockade of Bamako on 28 April. This is the baseline for any current Mali news.
 
-The wider context is the April 2026 JNIM and FLA offensive, which the US National Counterterrorism Center says took Kidal and hit sites near Bamako. Mauritania's president called on 10 November for solidarity with Mali, which he described as a war reshaping the region (see section 6).
+Background (older): Reuters sources said JNIM killed more than 100 Malian soldiers in September attacks around Dioura and Sevare. The figure comes from unnamed sources, not the junta.
 
-No new battlefield reporting from the last 72 hours was retrievable. Mali is therefore effectively Quiet in the sources available to me, which is an artefact of my access and not proof of calm.
+A report of unclear date says JNIM threatened to blockade the trading hub of Tonka in Timbuktu region after the army and Africa Corps deployed there (unconfirmed, undated). Isolating Tonka would hit trade across the region.
 
 3. Burkina Faso.
 
-No large-scale jihadist attack since late June, per AFP (6 November), and state media reported a JNIM "terrorist leader" killed in late October. The kill claim comes from Burkinabè state media and is unverified.
+Nothing current on security was verified. Quiet: nothing significant in the last 72 hours.
 
-JNIM and Islamic State Sahel are fighting each other in Burkina, with the state losing ground, Al Jazeera reported on 13 November. The rivalry could buy Ouagadougou breathing room if JNIM diverts forces to defend its positions.
+The Perkoa zinc mine reopening on 27 November (see section 1) is the only dated item. Traoré presided; the junta presents it as sovereignty over resources. Junta-linked framing should be assumed in official accounts.
 
-Human Rights Watch said on 4 November that an al-Qaeda-linked group killed at least 27 civilians in two September attacks in Yatenga province. This is an HRW finding about earlier events and underlines continued civilian targeting.
-
-HRW's April report accuses all parties of war crimes, and the Traoré government rejects that the country is in an armed conflict. It matters for any future accountability debate.
+Background: Traoré told Burkinabe to "forget" democracy in April 2026, three months after parties were dissolved. Context for the absence of any electoral timetable.
 
 4. Niger.
 
-Thirteen soldiers were reportedly killed in Tillabéri, per an allAfrica review dated 27 November (unconfirmed). Niger's defence ministry usually issues tolls days later, so the figure may change.
+Niger signed a headquarters agreement on 30 November covering the W-Arly-Pendjari complex. It involves a park shared with Burkina Faso and Benin, so it touches border security as well as conservation.
 
-The most recent confirmed large attack I could find was on 17 July near Doungourou on the Bankilaré-Téra axis, where the defence ministry reported 16 soldiers killed and 23 wounded. This is a government figure and shows the pattern in Tillabéri.
-
-Niamey hosted the first AES ministerial conference on education on 10 to 11 November. It adds to the confederation's institution-building.
-
-No other Niger developments within 72 hours could be retrieved.
+Background: a mutiny on 28 to 29 August 2026 targeted the presidency and airport in Niamey; analysts describe the regime as surviving but more fragile. No new developments were found for this window.
 
 5. Chad.
 
-President Mahamat Idriss Déby began a security tour of provinces on 7 November and suspended General Hamoda Mahamat Béchir, commander of defence zone no. 8, at Torboul in Ennedi Ouest. The decision was reported by Chadian outlets close to the presidency and signals unease over security in the north-east.
-
-Déby inspected infrastructure projects in Abéché on 11 to 12 November. The stop is near the Sudan border, where refugee inflows strain the east.
-
-A partial legislative election is reportedly set for 13 December in Assoungha department (unconfirmed). It is a minor vote with little weight on the national balance.
-
-Alwihda reports a "triumph" for Chad at an extraordinary ECCAS summit, and the 27 November press review says chairmanship passes to Chad (unconfirmed, sources conflict on the date and the post). Alwihda is Chadian and sympathetic to the government.
+Quiet: nothing significant in the last 72 hours. No Chad reporting dated in the window was found.
 
 6. Mauritania.
 
-Biram Dah Abeid resigned as MP on 9 November during the prime minister's confidence debate. He leads the best-known anti-slavery and opposition movement, so the move reshapes the opposition.
-
-Prime Minister El Moctar Ould Djay was reappointed after resigning with his government, and a 29-minister cabinet was formed (dates unclear in my sources). One report ties the resignation to a Somelec utility fire (unconfirmed, single source).
-
-President Ghazouani called for solidarity with Mali on 10 November, describing the war as upsetting the whole region's balance. The year of the source is unclear.
-
-Debate over a possible third term for Ghazouani has complicated national dialogue, per a June dispatch. It frames the domestic politics behind the opposition's moves.
+Quiet: nothing significant in the last 72 hours. Background only: Spain urged the European Commission on 28 September to speed up talks with Mauritania on a new fisheries protocol, since the current one expired on 15 November; I could not confirm what followed.
 
 7. Alliance of Sahel States (AES), ECOWAS and regional diplomacy.
 
-AES members validated three shared health mechanisms on 27 November (unconfirmed, single source). It continues the drive toward joint institutions.
+AES-ECOWAS negotiations are reported to have run since March 2026, with the chief negotiator's mandate extended to December 2026 and no new date or venue announced (as of late September). That December expiry makes a renewal or outcome worth watching, though I found no December news.
 
-The AES held its first education ministers' conference in Niamey on 10 to 11 November. Together with the health step, it points to a sector-by-sector build-out.
-
-Earlier this year the AES launched a unified military force of about 5,000 troops and named Burkina's Ibrahim Traoré head of the alliance at the December 2025 Bamako summit. Older context, but still the baseline for the ECOWAS split.
-
-ECOWAS is deploying a regional standby force, per Al Jazeera in March. It remains a counterweight that the AES rejects.
+Background: the AES launched a unified force of about 5,000 troops in late December 2025.
 
 8. Jihadist groups (JNIM, Islamic State Sahel, ISWAP) and spillover to coastal West Africa and Nigeria.
 
-JNIM and Islamic State Sahel are in open conflict, with Al Jazeera (13 November) arguing the state is losing ground as they fight each other. For analysts it is the key structural dynamic in the central Sahel.
+Nigeria's army says troops killed 14 ISWAP fighters, including key commanders, in Borno around 30 Nov-1 December (unconfirmed). Reports name Gajiganna in Magumeri and Damboa areas and describe a counter-offensive after a failed attack; casualty figures are the army's own.
 
-Suspected Boko Haram fighters renewed attacks on military sites in southern Borno, the latest on 17 November along Yamtake Road in Gwoza, according to an advocacy group's account. No casualty figure or army confirmation was found (unconfirmed).
+Background: a joint Nigeria-US campaign against ISWAP and Boko Haram began in 2026, and Nigerian authorities said 175 militants had been killed by 19 May (authorities' figure).
 
-Nigerian troops said they killed 48 ISWAP fighters in a five-hour battle in Yobe on 30 October. This is a military claim, unverified.
-
-ISWAP reportedly killed about 15 soldiers in a mid-October base attack in Borno, after which the army chief visited troops. It shows ISWAP's continued base-overrun capability.
-
-No coastal West Africa (Benin, Togo) incident from the last 72 hours was retrievable.
+No verified coastal-state (Benin, Togo, Ghana) incidents were found for this window.
 
 9. Russia's Africa Corps and other outside powers (France, US, Turkey, UAE, China)
 
-Africa Corps personnel were the target of the 2 November JNIM IED claim near Sévaré-Konna. It shows Russian forces sharing the exposure of Malian convoys.
-
-French military aircraft are to make a technical stopover in Chad linked to an exercise running 8 to 30 November in Côte d'Ivoire and Gabon (single source, unconfirmed). Chad ended its defence accord with France in 2024, so even a brief stop is politically notable.
-
-About 2,000 Russian personnel were reported across the three AES states as of March. An older estimate.
-
-Quiet: nothing found on the US, Turkey, UAE or China in the last 72 hours.
+Quiet: nothing significant in the last 72 hours. Background analysis only: think-tank pieces argue Africa Corps' main resource focus is Niger's uranium and Mali's gold, with mixed results.
 
 10. Humanitarian situation and migration routes.
 
-The regional food-security body CILSS warned of fodder and water deficits affecting over 60% of the Sahelian zone (per the 27 November allAfrica review, unconfirmed). It points to a hard pastoral dry season.
-
-OCHA estimated about 24.3 million people in the Sahel needing urgent aid in 2026. This is a UN figure from early in the year; aid funding is reportedly at a ten-year low.
-
-UNHCR called on 9 October for urgent investment as displacement deepens across the Central Sahel. Only the headline was visible to me.
-
-Nothing on migration routes within 72 hours was retrievable.
+Quiet: nothing significant in the last 72 hours. No dated humanitarian or migration reporting was found for this window.
 
 11. Economy, mining and energy.
 
-Barrick and Mali's government appear to be restarting dialogue after the 2025 settlement, with a reported 25 November meeting in Bamako (unconfirmed). Mali's gold revenue depends on the complex's recovery.
+Burkina Faso's state-owned Perkoa zinc mine reopened on 27 November after four-plus years of closure (unconfirmed, single source). It reflects the AES states' turn toward state control of mining.
 
-Barrick signed a collective agreement with unions at Loulo-Gounkoto in late September, easing a strike threat. It removes one operational risk.
-
-The IMF warned on 12 November of financing and debt risks in the CEMAC zone (Chad's monetary area). It is context for Chad's budget pressures.
-
-A Franco-Mauritanian business forum was reported for 26 November in Nouakchott, year unconfirmed.
+Background: Niger's state uranium company reportedly signed a memorandum with Uranium One in December 2025 on permits and exploration.
 
 What to watch.
 
-Niger, next days: official confirmation or revision of the reported 13-soldier toll in Tillabéri.
+December 2026: expiry of the AES-ECOWAS chief negotiator's mandate; watch for an extension or new talks round.
 
-7 December: Mali's national exports day in Bamako.
+Next days: whether JNIM follows through on the Tonka blockade threat and whether the Bamako blockade has eased or tightened.
 
-13 December: reported partial legislative election in Assoungha, Chad.
+Next days: ISWAP response in Borno after the army's claimed commander kills.
 
-Early December: any Mali-Barrick follow-up after the 25 to 26 November visit.
+Mauritania: outcome of EU fisheries protocol talks after the 15 November expiry.
 
-Rolling: Mauritania's political fallout from Biram Dah Abeid's resignation and a possible by-election.
+Burkina Faso: whether Perkoa begins production and what offtake deals follow.
 
-Rolling: JNIM versus Islamic State Sahel clashes in Burkina and Mali, and ISWAP activity in Borno and Yobe.
+This feed: if the next run again returns thin results, the search tooling or allowed-domain list likely needs fixing.
 
-That's the end of your briefing. Sources are on your dashboard.
+That's the end of your Sahel briefing. Sources are on your dashboard.
