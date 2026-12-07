@@ -1,93 +1,127 @@
-Today's Sahel briefing has not been written yet. Here is the latest one, from Thursday, 3 December.
+Here is your Sahel briefing for Monday, 7 December.
 
-Thin-coverage edition: ISWAP commanders reported killed in Borno, Burkina reopens Perkoa zinc mine, Mali blockade backdrop.
+EU states push to reopen Sahel ties as Niger-Chad rift and Mahamid deadline loom.
 
-Compiled from sources dated 27 Nov-1 December 2026, with older background where marked. Items marked (unconfirmed) are single-source or early reports.
+Compiled from sources dated 22 November to 7 December 2026 (windows widened well beyond 72 hours; see note). Items marked (unconfirmed) are single-source or early reports.
 
-Coverage warning: This run's search tool returned almost no reporting dated inside the last 24 to 72 hours, and several outlets (Sahara Reporters, APA, WAVN, Zambian Observer) could not be fetched from this session. Sections below therefore list only what was found, with dates, and say "Quiet" where I found nothing current. Absence here does not mean nothing happened. Treat this as a thin edition and check Reuters, AFP and RFI directly.
+Collection note: In this run page fetching was blocked (most outlet domains did not resolve), and the search index returned very little dated within the last 24 to 72 hours. This briefing therefore rests on search-result summaries only, not on full articles. Items are dated where the source gave a date; undated results were left out. Treat it as a partial picture, and check the linked outlets directly.
 
 1. Top stories.
 
-Nigerian troops say they killed 14 ISWAP fighters, including commanders, in Borno on 30 Nov-1 December (unconfirmed). Search snippets credit the army's account; no ISWAP claim or independent check was available, so the figure is the military's alone.
+Nine EU member states have asked the European Commission to restart cooperation with Mali, Burkina Faso and Niger. The letter, reportedly signed by Germany, Austria, Belgium, Spain, Italy, Ireland, Malta, Portugal and Slovenia (not France), landed around the 1 December development ministers' council and prioritises civil-society programmes; the Commission has not decided. It matters because it would be the first visible crack in the EU's post-coup freeze.
 
-Burkina Faso reopened the Perkoa zinc mine on 27 November under 100% state ownership (unconfirmed, single secondary source). The state mining company SOPAMIB reportedly invested about 37 billion CFA francs (about 62 dollarsmillion); the junta's resource-nationalism push is the context.
+Niger-Chad relations remain the sharpest bilateral crisis in the central Sahel. Niamey summoned Chad's ambassador after an 24 October drone strike in the Agadez region that Niger says killed two civilians and attributes to Chadian territory with French backing; N'Djamena denies it (Niger's government account).
 
-Niger signed a headquarters agreement in Niamey on 30 November with the secretariat of the W-Arly-Pendjari protected-area complex. It is a minor but concrete sign of cross-border environmental cooperation continuing under the junta.
+Niger's Diffa governor has reiterated a 31 December 2026 deadline for the Mahamid community to leave. Authorities cite irregular stays and alleged document fraud; N'Djamena accuses Niamey of violating international law. The deadline falls in three weeks.
 
-Little else could be verified inside the window; the wider Mali crisis (JNIM/FLA offensive and Bamako blockade since April) remains the structural backdrop. See section 2.
+Mali's fuel supply fight continues. A report dated 22 November said a 756-truck fuel convoy reached Bamako overnight, bringing the total since early November to 2,261 trucks, while JNIM attacked army and Africa Corps positions in the Ségou region. This is a single aggregator account (unconfirmed).
 
 2. Mali.
 
-No verified Mali reporting dated 30 Nov-3 December was found. Quiet: nothing significant in the last 72 hours.
+A 756-truck fuel convoy reached Bamako on or around 22 November, per Assahifa, taking the total since early November to 2,261 trucks. The figures suggest the state is moving fuel through the JNIM blockade in large escorted columns, but the source does not say who supplied the numbers (unconfirmed).
 
-Background (older): JNIM and the Tuareg-led FLA launched coordinated attacks on 25 April 2026 that reportedly killed Defence Minister Sadio Camara, and JNIM declared a blockade of Bamako on 28 April. This is the baseline for any current Mali news.
+JNIM reportedly attacked at least two positions held by Malian troops and Russian Africa Corps partners in Ségou region, and Mali reported airstrikes near Niono. The report does not give casualty figures (unconfirmed).
 
-Background (older): Reuters sources said JNIM killed more than 100 Malian soldiers in September attacks around Dioura and Sevare. The figure comes from unnamed sources, not the junta.
+Background for the year: JNIM declared a "total siege" of Bamako in late April 2026 and claimed checkpoints near the capital and the capture of Tessalit and Hombori, per JNIM claims reported by Al Jazeera.
 
-A report of unclear date says JNIM threatened to blockade the trading hub of Tonka in Timbuktu region after the army and Africa Corps deployed there (unconfirmed, undated). Isolating Tonka would hit trade across the region.
+Nothing newer than late November surfaced for Mali in this run's accessible sources; coverage of the last 72 hours is missing, not necessarily quiet.
 
 3. Burkina Faso.
 
-Nothing current on security was verified. Quiet: nothing significant in the last 72 hours.
+Nine EU states' letter explicitly names Burkina Faso, and ActuNiger's headline summary also reports a UN statement welcoming Burkinabe progress on security, economy and diplomacy (not independently verified; ActuNiger page could not be opened).
 
-The Perkoa zinc mine reopening on 27 November (see section 1) is the only dated item. Traoré presided; the junta presents it as sovereignty over resources. Junta-linked framing should be assumed in official accounts.
+Context: In June 2026 Burkina Faso summoned the EU ambassador over criticism from a member of the European Parliament, per Rio Times reporting.
 
-Background: Traoré told Burkinabe to "forget" democracy in April 2026, three months after parties were dissolved. Context for the absence of any electoral timetable.
+Quiet: nothing significant in the last 72 hours in the sources I could reach. No dated battlefield reports for Burkina Faso surfaced.
 
 4. Niger.
 
-Niger signed a headquarters agreement on 30 November covering the W-Arly-Pendjari complex. It involves a park shared with Burkina Faso and Benin, so it touches border security as well as conservation.
+Niamey is reorganising its security and information apparatus after the 30 August mutiny attempt. Reporting after the mutiny said the junta regained control of the capital and that Tiani reappeared on 4 September to chair the Council of Ministers; a September feature describes army-chief and institutional reshuffles.
 
-Background: a mutiny on 28 to 29 August 2026 targeted the presidency and airport in Niamey; analysts describe the regime as surviving but more fragile. No new developments were found for this window.
+Niger's 2027 budget is reported at 3,429.21 billion FCFA, up 448.66 billion from 2026, per ActuNiger as relayed in search results (unconfirmed; page not opened and the outlet is close to authorities).
+
+Human Rights Watch said in July that three years of military rule have deepened repression.
+
+The Chad dispute and Diffa expulsions are covered in Top stories and Chad.
 
 5. Chad.
 
-Quiet: nothing significant in the last 72 hours. No Chad reporting dated in the window was found.
+Chad rejects Niger's drone-strike accusation and demands evidence, while saying Niamey fails to act against Chadian armed groups on its soil (Chadian government position as reported by local press).
+
+N'Djamena accuses Niamey of "trampling international law" over the Mahamid expulsions, and the African Commission on Human and Peoples' Rights sent an urgent appeal to Niger on 6 November.
+
+Domestic items: Alwihda Info's front page points to a customs reform announced by a new head of customs and calls for a gradual rise in private-sector wages; no detail was retrievable (unconfirmed).
+
+Tension since September: Niamey accused N'Djamena of involvement in the foiled mutiny, alleging French backing. This is Niger's government's claim.
 
 6. Mauritania.
 
-Quiet: nothing significant in the last 72 hours. Background only: Spain urged the European Commission on 28 September to speed up talks with Mauritania on a new fisheries protocol, since the current one expired on 15 November; I could not confirm what followed.
+Mauritanian opposition parties are reported to be denouncing restrictions on a meeting in Nouadhibou, per a headline dated 7 December on Afreeque; I could not open the article or corroborate it, so details are unknown (unconfirmed).
+
+Context: MFWA reported authorities blocked a 11 February 2026 rally by the AJD party meant to launch a new opposition coalition.
+
+No security or economic items were retrievable for Mauritania in the last 72 hours.
 
 7. Alliance of Sahel States (AES), ECOWAS and regional diplomacy.
 
-AES-ECOWAS negotiations are reported to have run since March 2026, with the chief negotiator's mandate extended to December 2026 and no new date or venue announced (as of late September). That December expiry makes a renewal or outcome worth watching, though I found no December news.
+The nine-state EU letter is the main diplomatic development this week, and it is aimed at the AES states collectively. The Commission must now review it; how a resumption would work is unclear.
 
-Background: the AES launched a unified force of about 5,000 troops in late December 2025.
+ECOWAS military chiefs have discussed cooperation with the AES and a planned 2,000-strong counterterrorism force targeted for end-2026, but coordination hinges on AES willingness (analysis, undated in results).
+
+The AES has imposed a 0.5 percent import duty on ECOWAS goods, per the CFR conflict tracker, keeping trade friction alive.
+
+The Niger-Chad dispute is the main intra-regional fault line (see Chad).
 
 8. Jihadist groups (JNIM, Islamic State Sahel, ISWAP) and spillover to coastal West Africa and Nigeria.
 
-Nigeria's army says troops killed 14 ISWAP fighters, including key commanders, in Borno around 30 Nov-1 December (unconfirmed). Reports name Gajiganna in Magumeri and Damboa areas and describe a counter-offensive after a failed attack; casualty figures are the army's own.
+JNIM is attacking positions in Ségou region while the army reports airstrikes near Niono (Assahifa, 22 November; unconfirmed, no casualty figures).
 
-Background: a joint Nigeria-US campaign against ISWAP and Boko Haram began in 2026, and Nigerian authorities said 175 militants had been killed by 19 May (authorities' figure).
+JNIM has reportedly shifted to mobile ambushes in the fight over fuel corridors, per The Sahel Brief's September edition; a July Mali convoy attack near Anéfis reportedly killed at least 50 soldiers, per Wikipedia's Mali War page (secondary source).
 
-No verified coastal-state (Benin, Togo, Ghana) incidents were found for this window.
+ISSAfrica warns JNIM's blockade tactics threaten West African trade corridors, relevant for coastal-state exposure.
+
+No dated Islamic State Sahel, ISWAP or coastal-spillover incidents surfaced for the window; this is a coverage gap, not a finding of calm.
 
 9. Russia's Africa Corps and other outside powers (France, US, Turkey, UAE, China)
 
-Quiet: nothing significant in the last 72 hours. Background analysis only: think-tank pieces argue Africa Corps' main resource focus is Niger's uranium and Mali's gold, with mixed results.
+The nine EU states, notably without France, want to re-engage the AES, which reflects Paris's isolation in the region.
+
+Niger and Chad both frame France as a backer of the other side: Niamey accuses Paris of supporting the Agadez drone strike, which France is not reported to have confirmed.
+
+A September investigation by Jeune Afrique, Bellingcat and The Sentry reviewed about 60 drone strikes by Mali's forces and Africa Corps.
+
+Quiet: no dated US, Turkey, UAE or China items surfaced in the last 72 hours.
 
 10. Humanitarian situation and migration routes.
 
-Quiet: nothing significant in the last 72 hours. No dated humanitarian or migration reporting was found for this window.
+The Mahamid expulsion order covers a community Jeune Afrique reportedly puts near 100,000 people; the deadline is 31 December. This is the main displacement risk in the window, and the figure is a single secondary report (unconfirmed).
+
+The African Commission's 6 November urgent appeal flags possible rights violations in the expulsions.
+
+Quiet: no dated migration-route or food-security reporting surfaced for the last 72 hours.
 
 11. Economy, mining and energy.
 
-Burkina Faso's state-owned Perkoa zinc mine reopened on 27 November after four-plus years of closure (unconfirmed, single source). It reflects the AES states' turn toward state control of mining.
+Mali's fuel logistics remain the economic pressure point, with the 22 November convoy tally of 2,261 trucks since early November (unconfirmed).
 
-Background: Niger's state uranium company reportedly signed a memorandum with Uranium One in December 2025 on permits and exploration.
+Niger's 2027 draft budget is up about 15 percent on the reported figures above (my arithmetic from the ActuNiger numbers; unconfirmed).
+
+Niger's junta moved against mining and oil firms earlier in 2026, per Wikipedia's 2026 Niger timeline (secondary source).
+
+Bellingcat's tracking of the Bamako fuel blockade remains a reference for how the blockade works.
 
 What to watch.
 
-December 2026: expiry of the AES-ECOWAS chief negotiator's mandate; watch for an extension or new talks round.
+Through December: whether the European Commission responds to the nine-state letter on Sahel cooperation.
 
-Next days: whether JNIM follows through on the Tonka blockade threat and whether the Bamako blockade has eased or tightened.
+31 December: Niger's deadline for Mahamid departures from Diffa; watch for forced movements into Chad and any Chadian or African Union reaction.
 
-Next days: ISWAP response in Borno after the army's claimed commander kills.
+Coming days: whether Niger and Chad escalate or de-escalate after the October drone strike and ambassador summons.
 
-Mauritania: outcome of EU fisheries protocol talks after the 15 November expiry.
+Ongoing: JNIM attacks on fuel convoys and escorts around Ségou and the Bamako approaches, and army airstrike claims.
 
-Burkina Faso: whether Perkoa begins production and what offtake deals follow.
+End of 2026: the target date for the planned ECOWAS 2,000-strong counterterrorism force and any AES response.
 
-This feed: if the next run again returns thin results, the search tooling or allowed-domain list likely needs fixing.
+Coverage gap: re-check Reuters, AFP, RFI and Studio Tamani for Mali and Burkina events of 5 to 7 December that this run could not reach.
 
 That's the end of your Sahel briefing. Sources are on your dashboard.
