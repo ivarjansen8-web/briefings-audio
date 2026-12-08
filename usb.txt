@@ -1,153 +1,161 @@
-Here is your US briefing for Monday, 7 December.
+Here is your US briefing for Tuesday, 8 December.
 
-Eisenkot moves to unseat Netanyahu as Congress races shutdown deadline and Fed hike looms.
+Shutdown deadline looms as Iran war fight stalls funding; US F-16 downed by friendly fire; Fed set to hike.
 
-Compiled from sources dated 4 to 7 December 2026. Items marked (unconfirmed) are single-source or early reports.
+Compiled from sources dated 4 to 8 December 2026. Items marked (unconfirmed) are single-source or early reports.
 
 1. Top stories.
 
-Israel's former military chief Gadi Eisenkot says he has formed a government to unseat Benjamin Netanyahu, with a Knesset confidence vote due within about a week. He leads a minority coalition of about 47 seats and needs 61 of 120, so he is counting on Arab-led parties; Likud says he is relying on "Israel's enemies".
+Congress has until Friday 11 December to avert a partial shutdown, and the Senate's first procedural vote on the stopgap was postponed on Monday. Thune wants to attach the NDAA, a farm bill, health measures and Section 702 to the vehicle, while Johnson's House favours a plain freeze to 19 March 2027; prediction markets put a lapse at about 23%. QNC News, 8 December; Political.org, 6 December (aggregators; unconfirmed on odds)
 
-Congress faces a funding cliff at 11:59 p.m. on Friday 11 December, and the Iran war is complicating the deal. The Senate holds a 5:30 p.m. cloture vote today on a vehicle (H.R. 2913) for a continuing resolution. Lawmakers are weighing language restricting the Iran war, while the Pentagon pushes a 1.5 dollarstrillion budget.
+CENTCOM confirmed that the F-16 lost near the Strait of Hormuz on 4 December was brought down by US friendly fire. The pilot was rescued off Oman; the Pentagon says it will now say "incorrect targeting", which matters because it shows how crowded and dangerous the Gulf air and sea space has become.
 
-Trump is publicly demanding a big rate cut days before the Fed is expected to raise rates on 9 December. Market odds of a hike exceed 95%, which would be the second hike in three months and puts Trump's own pick, Chair Kevin Warsh, at odds with him.
+Trump named UN Ambassador Mike Waltz as White House press secretary, starting next year. Karoline Leavitt publicly backed the move; no UN successor has been reported.
 
-The US and Iran are trading fire around the Strait of Hormuz. Reports describe Iranian anti-ship missile launches and US strikes on launch sites near Jask; details are inconsistent across outlets (unconfirmed).
+The Fed is expected to raise rates by 25 basis points on Wednesday 9 December, with markets pricing about 95% odds. It would put Chair Kevin Warsh, Trump's pick, at odds with a president who has demanded cuts. Admiral Markets preview (aggregator)
 
-November payrolls fell by 6,000, a sharp reversal from +165,000 in October. Unemployment is about 4%, and downward revisions removed 78,000 jobs from September-October.
+Incoming Senate Majority Leader Schumer said Democrats will open the new Congress on 3 January with bills on stock-trading limits, ACA tax credits and repealing tariff hikes, and he said he will not seek re-election in 2028.
 
 2. White House and the administration.
 
-Trump named UN Ambassador Mike Waltz as the next White House press secretary, starting 1 January. It is the latest piece of a post-midterm reshuffle.
+The administration plans to use 300 dollarsmillion from TikTok's DOJ settlement for Trump's triumphal arch and other D.C. projects. DOJ says this is legal and Trump says he is "entitled" to the money; critics call it diverting a child-privacy settlement. The Hill; Common Dreams (left-leaning framing)
 
-Stephen Miller has been chief of staff since 9 November, replacing Susie Wiles. CBS reports officials do not expect the immigration crackdown to slow, and the NYT reported Trump blamed Wiles for the midterm losses.
+Judge Tanya Chutkan issued a preliminary injunction on 3 December blocking construction of the arch, after a similar November ruling by Judge Brinkema in Virginia. She found the plaintiffs, Vietnam veterans and Virginia and D.C. officials, likely to succeed on the merits.
 
-The Washington Post reports Trump has asked allies who could replace Defense Secretary Pete Hegseth. It adds that Hegseth keeps important allies, including Miller; no change has been confirmed.
+Nvidia's Jensen Huang defended a 25 dollarsmillion donation tied to the White House ballroom as "not for President Trump", while Sen. Blumenthal's probe asks whether donors were offered favours.
 
-The National Park Service widened the White House security perimeter through 31 December at the Secret Service's request. The notice cited "sensitive intelligence" without detail (unconfirmed).
+Trump warned he could move US troops out of Asia, Europe and Africa if Democrats force a shutdown. Separately, an unsigned Hegseth memo reportedly would suspend Ukraine support and begin redeploying forces from Europe on a lapse. NBC News live blog; Breitbart, 7 December (single-source; unconfirmed)
 
-Trump posted updates on the White House ballroom and a Lincoln Memorial promenade project. Aggregators say the Supreme Court has allowed ballroom construction to continue.
+John Bolton was sentenced on 4 December to six months in prison and a 2.25 dollarsmillion fine under the Espionage Act, far below the five years prosecutors sought. Trump called him a "sleazebag"; Bolton is the first prominent Trump critic jailed in this term.
+
+Trump granted a posthumous pardon to Billie Holiday, and the House passed an energy-permitting bill that now goes to his desk.
 
 3. Congress (House, Senate, key votes, investigations)
 
-The Senate votes at 5:30 p.m. today on a 103-nominee en bloc package and on cloture to proceed to the stopgap-funding vehicle. Failure would leave only four days before a lapse beginning 12 December.
+The Senate agreed 51 to 43 on 7 December to a resolution packaging 103 nominees, and set up a cloture vote on H.R. 2913, originally a Ukraine aid bill, as the shell for the stopgap. The outcome of the cloture step was not found. Unbiased Headlines, 7 December (aggregator; unconfirmed)
 
-No final continuing-resolution text or duration had been released as of the latest reports. Past midterm lame ducks have all extended the first post-election deadline, which makes another stopgap the base case; that is one analysis, not a forecast from leaders.
+Democrats Duckworth, Kaine and Merkley want to bar funds for offensive operations against Iran, including enforcing the naval blockade, without congressional authorisation. House Majority Leader Scalise says he will not tie the president's hands; the Senate rejected a war-powers resolution 51 to 48 on 20 November.
 
-Rep. Thomas Massie has filed a new Iran war powers resolution to force a mid-December floor vote. He has pivoted from pursuing Hegseth's impeachment to this vote.
+A bipartisan group of House members warned leaders on 7 December against attaching a Section 702 reauthorisation to must-pass legislation. The statutory authority reportedly lapsed in June with collection continuing under existing court approvals, and there is no consensus on a warrant requirement. BizPac Review, 7 December (partisan outlet; timeline conflicting)
 
-The House returns Tuesday 8 December, with votes at 6:30 p.m., including a bill banning stock trading by members of Congress, the president and judges. It is on the suspension calendar, so it needs two-thirds.
+Schumer said Democrats are sceptical Trump will cut deals despite recent overtures, and pledged to prioritise ending the Iran conflict from 3 January.
 
-The Senate is also handling the Protect College Sports Act (S.4668).
+House Homeland Security Democrats demanded that DHS pull undertrained ICE officers from the field. Political.org, 7 December (unconfirmed)
 
 4. Courts and the Supreme Court.
 
-The Supreme Court appeared divided on 2 December over bans on AR-15-style rifles in Connecticut and Illinois. ABC reports a conservative majority looks likely to strike categorical bans, while SCOTUSblog describes the bench as split.
+The Supreme Court declined to review the corruption conviction of ex-Illinois House Speaker Michael Madigan, with no noted dissents.
 
-The Court declined to halt the execution of the Fort Hood shooter, carried out by firing squad on 5 December. NBC separately reported that Pentagon personnel were told to film the execution from multiple angles.
+The justices passed on a nondelegation challenge (Pheasant v. United States), with only Justice Gorsuch dissenting. His dissent is a reminder that the doctrine has fewer takers than conservatives hoped.
 
-The Court refused on 3 December to block enforcement of a school vaccine requirement and granted review on 4 December on criminal-appeal procedure. Oral argument continues today.
+The Court also turned away cases on pro-Palestinian student protests and declined to act on several Trump-linked petitions.
 
-Plaintiffs in NIAC Action v. Trump moved for summary judgment in D.D.C. on 4 December. They ask the court to declare the Iran war unconstitutional; courts have rarely reached the merits of war-powers claims.
+Two AR-15 and semiautomatic rifle ban cases (Cook County; Connecticut) were argued 2 December, with the justices appearing divided; decisions are expected roughly February to May 2027. SCOTUSblog; Supreme Court case tracker (tracker; verify)
 
-A Colorado federal judge ordered the administration to return a deported Guinean mother, calling ICE's conduct "disgraceful".
+Two federal judges have now blocked the Trump arch, putting the administration's TikTok-funded plan on hold pending appeal.
 
 5. Parties, elections and polls.
 
-Democrats won both the House and the Senate in the 2026 midterms, according to a Reuters/Ipsos poll write-up and results trackers. Democrats are optimistic and Republicans discouraged.
+An I&I/TIPP poll released 7 December has Trump's net favourability at -16, down from -6 in November, with drops among both Democrats and Republicans but a small rise among independents. Issues and Insights, 7 December (right-leaning pollster)
 
-Trump's approval sits near 35%. CNN's 2 December survey showed 34% approve and 65% disapprove; averages range from 35.4% to 36.9%. Gallup no longer publishes a presidential approval series.
+Aggregators put Trump's approval around 37 to 39% with Democrats about 7 to 9 points ahead on the generic ballot, after a midterm in which the GOP lost its Senate majority. US Polling Data tracker (aggregator; figures vary)
 
-"Double haters" mostly backed Democrats in the midterms but could switch in 2028. About 81% of them say the country is on the wrong track.
+A Catawba-YouGov survey found only 36% of North Carolina Republicans back Trump over the party, down from 54% a year ago.
 
-The 2028 redistricting fight is already under way in several states.
+Schumer announced he will not seek re-election in 2028, opening a leadership succession contest.
 
 6. Foreign policy (with a Middle East focus)
 
-Eisenkot says he sees no imminent need to restart US-Israeli strikes on Iran and will cooperate with Trump's post-Gaza plan. Trump reportedly spoke with him and said he would work with him; Axios reported Trump told Israel not to attack Iran before a new government forms.
+Trump said the US "doesn't need to deal with" Tehran anymore, while Iran says no nuclear talks are under way. US officials denied to Axios that a joint US-Israeli strike is planned this week; Treasury delisted eight Iran-linked tankers on Monday (Reuters, via Gulf News).
 
-Trump said the US is no longer interested in a deal with Iran, while Qatar says efforts to revive talks continue. Iran claims more tankers are hitting mines in Hormuz; the US says the transit corridor is clear.
+Saudi Arabia intercepted a Houthi missile aimed at Riyadh, even as oil fell for a fourth straight session despite Hormuz risks.
 
-CENTCOM reportedly said an F-16 lost on 4 December near Hormuz was mistakenly hit by another US jet (unconfirmed).
+Gadi Eisenkot is trying to form an Israeli government without Netanyahu, whose unity offer with a rotating premiership was rebuffed. The outcome depends on a Knesset vote and possibly on two Arab-majority factions holding 19 seats; reports conflict on whether he has the numbers.
 
-The UN accuses Israel of war crimes in Lebanon, and Houthis killed dozens of Yemeni soldiers. The regional spillover continues alongside the Iran war.
+Board of Peace adviser Josh Gruenbaum blamed Netanyahu for stalling the Gaza plan, and Eisenkot reportedly told Trump he would honour Netanyahu's commitments. Israel has approved an International Stabilization Force but not the Palestinian technocratic committee or a new police force.
 
-Europe, Ukraine and the US (Kushner, Witkoff) met virtually on 4 December, and the EU-NATO-Ukraine side urged Russia to set a date for talks. Politico reports Europe agreed a framework with phased sanctions relief and a "snapback" mechanism; lawmakers have also urged Trump to remove Witkoff.
+Witkoff and Kushner claim "a lot of progress" on Ukraine, but the Kremlin says no talks date is set and 37 Democrats and one Republican urged Trump to remove Witkoff. Russia struck Ukrainian energy sites overnight into Monday.
 
 7. Defence and the Pentagon.
 
-Hegseth told the Reagan National Defense Forum on 5 December that a 1.5 dollarstrillion budget is a "bare minimum". He listed munitions, drones, shipbuilding and AI, and linked the money to Iran and Ukraine.
+Hegseth told the Reagan National Defense Forum that the US needs "a bare minimum" of 1.5 dollarstrillion for munitions, drones, shipbuilding and AI. The figure is about a third above the roughly 1.1 dollarstrillion NDAA now in play.
 
-Ukraine has waited since August for Hegseth to approve a sale of 60 Patriot interceptors, per the FT. The sale remains unapproved.
+The Pentagon said it is retiring the term "friendly fire" in favour of "incorrect targeting" after the F-16 loss, which CENTCOM tied to multiple IRGC drone and missile threats against shipping.
 
-US forces have destroyed a second mine-laying drone in Hormuz in a week and struck Iranian air-defence and cruise-missile sites.
+A reported unsigned Hegseth order would halt Ukraine support and start pulling forces from Europe in a shutdown. Breitbart, 7 December (single-source; unconfirmed)
 
-The Fort Hood execution filming order has drawn scrutiny. A Pentagon official denied any livestream was provided to Hegseth.
+The Intercept reports the boat-strike campaign has killed more than 250 civilians across 75 boats, with no public evidence of drugs aboard. The outlet is left-leaning and the figures are its own tally. The Intercept, 7 December (unconfirmed)
+
+ProPublica reports that the push to hire 2,500 sexual-assault prevention specialists has collapsed and that the headquarters staff directing the effort was cut by over 40%.
+
+About 2,981 National Guard troops are deployed in D.C., with the Pentagon saying the mission runs through January 2029.
 
 8. Intelligence and OSINT.
 
-The CIA and ODNI suffered a hack of an unclassified open-source intelligence system, reported on 24 November. Officials say classified networks were unaffected; the NGA may also have been hit, and attribution is unresolved.
+A Daily Mail investigation published 3 December alleges a feud between former DNI Tulsi Gabbard and CIA Director John Ratcliffe, including a threatened criminal referral over access to FISA data and the shutdown of a records task force. It rests on anonymous former officials and I found no CIA or ODNI response. emptywheel, 4 December (commentary on single-outlet reporting; unconfirmed)
 
-An NSA outage was resolved, per reporting, with the most sensitive systems unaffected.
+Gabbard is listed as having resigned effective 19 June 2026, so this is a dispute over her tenure. Wikipedia: Tulsi Gabbard (unconfirmed)
 
-The CIA says Iran's oil revenue will run out by the end of the year, and Trump is exercising "strategic patience".
+The Section 702 fight is the main oversight story: intelligence leaders oppose a warrant requirement, while Wyden and Lummis's short extension to 31 May 2027 was blocked.
 
-Open-source (unverified): ISW's 5 December assessment says Russia launched a large missile and drone strike on energy targets on 4 to 5 December. ISW also reports Ukrainian advances north of Kharkiv, and that Russia's November losses were the war's highest monthly rate.
+Open-source: satellite imagery posted by the account Absolutely Reliable Source reportedly shows damage to two workshops at Russia's 53rd Arsenal after a 4 December Ukrainian strike. This is open-source and unverified. United24 Media (unverified)
 
-Open-source (unverified): satellite analysts dispute Hormuz oil-flow counts. One Kpler-based analysis says satellite data contradicts AIS-based claims; sources are secondary.
+Open-source: Bellingcat's radar-based damage proxy tool and its November study of public maps exposing US bases targeted by Iran remain reference points while commercial imagery over Iran is under a US-requested blackout. No new ISW product dated 7 to 8 December surfaced.
 
 9. Economy, trade and tariffs.
 
-The Fed meets 8 to 9 December and is expected to hike by a quarter point. Trump claims Warsh phoned him during the blackout period; Warsh has not confirmed this.
+November payrolls fell by 6,000 against a forecast gain of about 90,000, while unemployment dipped to 4.0%. Pay growth is below inflation, a mixed picture heading into the Fed meeting.
 
-Payrolls fell 6,000 in November against forecasts of about 88,000 to 90,000. A weak labour market alongside rate hikes raises stagflation worries.
+Headline PCE inflation is 3.8% and core 3.3%, well above target, so markets expect hikes rather than cuts.
 
-A Chicago Fed study estimates about 985 manufacturing jobs lost per month per 1-point rise in tariff costs. It notes protection effects offset part of the loss.
+Warsh has given little forward guidance, so traders will watch the 2:30 p.m. ET press conference on 9 December for a January signal.
 
-The Supreme Court previously struck down the IEEPA tariffs. I found no new tariff ruling this week (per a Lawfare podcast description).
+The White House has advanced new tariffs, while Democrats plan a repeal push in January. A New York Fed speech argues earlier tariff effects on goods inflation have largely faded.
+
+Oil fell for a fourth session despite Hormuz risk, easing one inflation pressure.
 
 10. Immigration and homeland security.
 
-DHS says ICE made a record 483,200 deportations in fiscal 2026 and over 491,000 arrests. TRAC has raised questions about how deportations are counted.
+DHS reports a record 483,200 deportations and over 491,000 arrests in fiscal 2026, still short of Trump's promised one million a year. DHS, 12 November; Fox News (agency figures)
 
-A federal judge in Colorado ordered ICE to return a deported mother on 3 December. The 23-page ruling urged Congress to step in.
+DHS Secretary Markwayne Mullin says ICE has been "unleashed", a change of tone after Noem's ouster.
 
-ICE detained a 17-year-old girl in Falmouth, Massachusetts. Meanwhile DHS is opening a 528-bed family and children's detention centre in Alexandria, Louisiana (unconfirmed).
+The acting ICE director said the agency will not use ships for deportations.
 
-DHS Secretary Markwayne Mullin took over in March after Kristi Noem's removal, and DHS messaging continues to blame sanctuary policies.
+An Iowa City mother sued DHS and ICE over a third-country deportation to Sierra Leone, a practice the Supreme Court let resume in September.
+
+House Homeland Security Democrats want undertrained ICE officers pulled from the field, and advocacy groups want ICE funding cut in the incoming Congress. Political.org (unconfirmed)
 
 11. States and governors.
 
-Mississippi's legislature sent a state Supreme Court redistricting map to Gov. Tate Reeves on a near party-line vote. Minority leaders predict a Voting Rights Act suit.
+Twelve of 13 D.C. Council members wrote on 7 December to six incoming Democratic governors, from Alaska, Georgia, Iowa, Nevada, Ohio and Texas, asking them to withdraw National Guard troops from the capital. Those states supply 640 of 2,981 troops, and Mayor-elect Janeese Lewis George did not sign.
 
-Reeves hinted he may add legislative redistricting before the January qualifying deadline.
+Mississippi Gov. Tate Reeves called a second redistricting special session in two weeks, this time to redraw state legislative lines, starting Wednesday 9 December.
 
-Wisconsin's incoming Democratic governor David Crowley says he would sign a redistricting bill. Democrats now control the legislature.
-
-Illinois Gov. JB Pritzker reportedly signed a Democratic-drawn map; I could not confirm the date (unconfirmed).
+The Guard question tests the incoming governors, since troops stay under state command even when federally funded.
 
 12. Media and public opinion.
 
-Americans are in a sour mood on the economy and US leadership, per a recent poll.
+Waltz's shift from UN ambassador to podium is read as Trump wanting a combative "blocker, tackler, fighter" facing the press corps.
 
-Trump's Fed remarks are being framed differently across outlets. The Washington Post frames them as a clash with his own appointee, while Trump says Warsh praised growth.
+The Washington Post reports Witkoff and Kushner are called out of their depth by critics on Ukraine, a framing the White House rejects.
 
-Right-leaning outlets such as Just the News cast Waltz's appointment as a promotion. Democrats' reaction to the Miller elevation was sharply critical.
+Coverage of the arch funding splits by outlet: The Hill and Vance's defence frame it as lawful, Common Dreams calls it illegal looting.
 
-Quiet: no major new media-industry developments surfaced in the last 72 hours.
+A reader-skeptical note on sourcing: several shutdown and Fed items come from aggregator sites, so treat odds and numbers as provisional.
 
 What to watch.
 
-Monday 7 December: Senate 5:30 p.m. votes on nominations and the stopgap-funding vehicle; Supreme Court argument continues.
+Tue 8 December: House returns; Senate stopgap cloture and the Iran amendment fight over the H.R. 2913 vehicle.
 
-Tuesday 8 December: House returns (votes 6:30 p.m.); Fed meeting begins.
+Wed 9 December: Fed decision at 2 p.m. ET and Warsh press conference; Mississippi special session opens.
 
-Wednesday 9 December: Fed decision and Warsh press conference, with a hike expected.
+Fri 11 December / Sat 12 December: funding lapse deadline; watch for a one-week extension and whether Hegseth's contingency order is signed.
 
-By about 14 December: Knesset confidence vote on Eisenkot's government.
+Early next week: Eisenkot's Knesset vote and any strike signals on Iran; the F-16 investigation.
 
-Friday 11 December, 11:59 p.m.: funding lapses unless a CR passes; Massie's Iran war powers vote may follow in mid-December.
+Section 702: the administration's reported 9 December start for renewal, against a 16 March end of collection.
 
-Unscheduled: the date of any Russia-Ukraine talks round, and any Hegseth leadership change.
+3 January: the new Congress and Schumer's majority agenda; appeal filings on the arch injunctions.
 
 That's the end of your US briefing. Sources are on your dashboard.
